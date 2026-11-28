@@ -20,3 +20,7 @@
     eg <App/> <Book/> <User/> <Product/> <ProductList/>
 
 5. must be closed during rendering 
+
+
+UseState will return two things
+1. Variable,A Function the fn can be used to update the variables values its a fn that is availabe in react nd it takes default value of variable
